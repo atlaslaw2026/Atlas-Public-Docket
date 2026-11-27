@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "matter": "CONTROLLER-REASK-20261126",
+  "generated": "2026-11-27",
+  "revision": "pub-m-036",
+  "record_count": 1,
+  "records": [
+    {
+      "file": "001-public-packet-controller-reask-20261126.md",
+      "sha256": "ddb95944b541585b7b631943cdff966efd6104b4e113870c58933a765fc9aec1",
+      "bytes": 8728
+    }
+  ]
+}
