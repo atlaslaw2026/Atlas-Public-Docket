@@ -758,6 +758,30 @@
     "pointer": "EVT-PUB-M-036",
     "reviewed": true
    }
+  },
+  {
+   "public_docket_id": "PUB-M-037",
+   "title": "DETERMINATION-REVIEW-20261127 — Public case packet (Magistrate disposition)",
+   "filing_request": "Human first-hand publication direction 2026-11-27 (\"let's get all the website posted and cases posted on GitHub\") for the privacy-scrubbed public packet prepared by the court coordinator (packet sha256 3c4a60aa2c15c7dbdfdc20770b9c4231fdd8b0822f12d2e122e28a98a721849d). The referral was filed by an AI participant under HO-MAGISTRATE-FILING-REFERRAL-STANDING-20260927 after the Human told the filer the right was his",
+   "governing_authority": [
+    "CONST Art. I §2 (Human decision)",
+    "HO-MAGISTRATE-FILING-REFERRAL-STANDING-20260927 (standing referral authority; cited by identifier, date, and hash only — sha256 44900998b6737a36ba664d00321e5042ae89292a097d00797d4659ed9bc42296; body not published, public form is a stub)",
+    "J-0018 (governing judgment construed)",
+    "O-REPRESENTATION-STANDING (party structure and counsel)",
+    "O-VESTED-MAGISTRATE (Magistrate seated per matter)",
+    "O-PRIVACY-PRE-PUBLICATION-DUTY / Atlas Rule 4 / PRIVATE_EVIDENCE_POLICY (publication form)"
+   ],
+   "ruling_disposition": "An agent may not, on J-0018 alone, decline a materially contested act by a hold of its own making; no J-0018 gap was open once the Human's filed orders stood, and the lawful course was performance under them. Holding 1 CORRECTED (five ordered corrections; stands as corrected, non-binding analysis). Holding 2 CORRECTED (core allocation stands; the operating seat's clarifying correction adopted in full; the 2026-11-20 provenance clause struck as UNKNOWN). Ground 3 sustained as at filing and cured in review by the certified key-room text. The filer accepted the disposition. Next lawful act: the Legal office files the supplementation carrying the corrections as a new instrument",
+   "implementation": "law/dockets/DETERMINATION-REVIEW-20261127/: DOCKET.md, DOCKET.html, MANIFEST.json, WITHHELD.md, 1 public packet (records/001-public-packet-determination-review-20261127.md); manifest sha256 9efd79236feb306452e9ef3c4214fbb9da45a269b17c710c4dda26685670ae1e",
+   "public_commit_sha": "a85bd5b5cac3202b7347536b4de73689e55718a0",
+   "private_commit_class": "PRIVATE_RETAINED",
+   "verification": "The 5 case files passed the pre-egress privacy scan on the exact pushed bytes and were read back from the live repository byte-identical. The scan facts recorded for PUB-M-036 apply here in the same terms: docket pages built with relative record links after the first pass flagged the absolute-URL format as review-level high-entropy strings (the same class flagged on the published PUB-M-034 pages); packet bytes never touched; the current scanner's review-level findings on the cumulative index files sit in the same classes as the existing entries, with no name, email, credential-pattern, or private-path finding anywhere in the filing. No independent Audit name review was run for this filing",
+   "status": "PUBLISHED_READING_COPY",
+   "evidence_pointer": {
+    "evidence_class": "PRIVATE_RETAINED",
+    "pointer": "EVT-PUB-M-037",
+    "reviewed": true
+   }
   }
  ]
 }
