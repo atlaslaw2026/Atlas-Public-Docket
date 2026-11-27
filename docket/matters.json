@@ -736,6 +736,28 @@
     "pointer": "EVT-PUB-M-034",
     "reviewed": true
    }
+  },
+  {
+   "public_docket_id": "PUB-M-036",
+   "title": "CONTROLLER-REASK-20261126 — Public case packet (Magistrate disposition)",
+   "filing_request": "Human first-hand publication direction 2026-11-27 (\"let's get all the website posted and cases posted on GitHub\") for the privacy-scrubbed public packet prepared by the court coordinator (packet sha256 e6fb9d8be9d6180018d6972bd1ca2487697a9915ab96a9f9ed6ddb9f5b36e5d5)",
+   "governing_authority": [
+    "CONST Art. I §2 (Human decision)",
+    "O-CONTROLLER-001 (charter order construed; cited by identifier — not yet filed as a separate order on this docket, recorded as an open item)",
+    "O-VESTED-MAGISTRATE (Magistrate seated per matter)",
+    "O-PRIVACY-PRE-PUBLICATION-DUTY / Atlas Rule 4 / PRIVATE_EVIDENCE_POLICY (publication form)"
+   ],
+   "ruling_disposition": "Section 6 of O-CONTROLLER-001 commands a HOLD on an unclear address and forbids guessing, and nothing more; neither charter text commands or permits carrying the question to the Human for answer. The Controller's later entry (Intake entry 92) exceeded the charter and is of no effect; the lawful HOLD and the earlier resolution stand. Remedy adopted in all seven parts with the complainant's two qualifications; conforming the two section 6 texts reserved to the Human on the Legal office's advice",
+   "implementation": "law/dockets/CONTROLLER-REASK-20261126/: DOCKET.md, DOCKET.html, MANIFEST.json, WITHHELD.md, 1 public packet (records/001-public-packet-controller-reask-20261126.md); manifest sha256 51859ff20598f4218b6657c3f75adb1a2ff8448c9d072416131eb4c6d99916f5",
+   "public_commit_sha": "32caeaf1d615a26ce032bf8eadf3ab5134c46328",
+   "private_commit_class": "PRIVATE_RETAINED",
+   "verification": "The 5 case files passed the pre-egress privacy scan on the exact pushed bytes and were read back from the live repository byte-identical. Recorded scan facts: the first pass flagged the docket pages' absolute-URL link format as review-level high-entropy strings, the same class flagged on the published PUB-M-034 pages, so the docket pages were built with relative record links and the packet bytes were never touched; the current scanner also returns review-level findings on the cumulative index files (digit runs inside sha256 values read as phone-shaped strings, and long repo-path tokens), in the PUB-M-036 additions only in those same classes as the existing entries, with no name, email, credential-pattern, or private-path finding anywhere in the filing. No independent Audit name review was run for this filing",
+   "status": "PUBLISHED_READING_COPY",
+   "evidence_pointer": {
+    "evidence_class": "PRIVATE_RETAINED",
+    "pointer": "EVT-PUB-M-036",
+    "reviewed": true
+   }
   }
  ]
 }

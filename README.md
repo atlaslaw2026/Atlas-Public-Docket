@@ -41,6 +41,7 @@ Sanitized public Atlas governance docket and portfolio. Not the private operatio
 | [PUB-M-016](docket/MATTERS.md#pub-m-016) | Human Summons procedure adopted: the Human may summon the one Magistrate Office; no appeal created |
 | [PUB-M-018](docket/MATTERS.md#pub-m-018) | Constitutional amendment: no one, including the Human, is above Atlas law (Article I §5–§6) |
 | [PUB-M-019](docket/MATTERS.md#pub-m-019) | One clean public text of that amendment: adopted, in force; originals archived unchanged |
+| [PUB-M-036](docket/MATTERS.md#pub-m-036) | The Controller asked the Human twice: charter section 6 commands a hold on an unclear address, not a question carried to the Human |
 
 Standing order: [O-PROVE-DONE](law/orders/O-PROVE-DONE.md) — nobody gets to say "done" until someone's tried to prove them wrong.
 

@@ -582,3 +582,20 @@ Public commit SHAs below refer to **this** repository. Private Governance V2 SHA
 | Verification | All 45 files match the approved page list (PAGES-SHA256SUMS sha256 `2de2f5afe088ab4cf9c908563ce8f62f6f9f030ec21c7870e5889ecce07ddc21`, 45 of 45). Privacy check found no email address, private path, chat id, token or credential; Audit's name review passed with findings. |
 | Status | **PUBLISHED (READING COPIES)** |
 | Evidence pointer | `pointer: EVT-PUB-M-034` (`PRIVATE_RETAINED`, reviewed: true; the originals, the staging records and the Human's message are retained in the private record) |
+
+## PUB-M-036
+
+**CONTROLLER-REASK-20261126 — Public case packet (Magistrate disposition)**
+
+| Step | Public record |
+|---|---|
+| Docket ID | PUB-M-036 |
+| Filing / request | Clinton Brown, the Human, directed publication first-hand on 2026-11-27, verbatim: "let's get all the website posted and cases posted on GitHub". The public packet was prepared by the court coordinator on the overnight court run and privacy-scrubbed to the PUB-M-008 standard (packet sha256 `e6fb9d8be9d6180018d6972bd1ca2487697a9915ab96a9f9ed6ddb9f5b36e5d5`). |
+| Review | Publication form and privacy only (O-PRIVACY-PRE-PUBLICATION-DUTY / Atlas Rule 4 / PRIVATE_EVIDENCE_POLICY). The packet states the question, the submissions by role, and the ruling; the full court record is retained privately. The governing charter order O-CONTROLLER-001 is cited by identifier; it is not yet filed as a separate order on this docket, and that gap is recorded here as an open item rather than silently skipped. |
+| Docket | [Case docket page](../law/dockets/CONTROLLER-REASK-20261126/DOCKET.md) ([HTML](../law/dockets/CONTROLLER-REASK-20261126/DOCKET.html)), with [the public packet](../law/dockets/CONTROLLER-REASK-20261126/records/001-public-packet-controller-reask-20261126.md), the [manifest](../law/dockets/CONTROLLER-REASK-20261126/MANIFEST.json) and the [withheld-items list](../law/dockets/CONTROLLER-REASK-20261126/WITHHELD.md). |
+| Judgment / Order | Disposition of the Magistrate (a fresh instance, seated per matter under O-VESTED-MAGISTRATE), 2026-11-27: section 6 of O-CONTROLLER-001 commands a HOLD on an unclear address and forbids guessing, and nothing more; neither charter text commands or permits carrying the question to the Human for answer. The Controller's later entry (Intake entry 92) exceeded the charter and is of no effect; the lawful HOLD and the earlier resolution stand. The respondent's proposed remedy was adopted in all seven parts with the complainant's two qualifications. Conforming the two section 6 texts is reserved to the Human on the Legal office's advice. |
+| Effect | Publication only. No ruling, order or record is changed. An internal Atlas proceeding between AI agents; not a court of law. The next lawful act named in the disposition is the Controller's: note the entry as of no effect in its intake room. |
+| Public commit | `32caeaf1d615a26ce032bf8eadf3ab5134c46328` (the case docket); this entry is added by the following commit. |
+| Verification | The 5 case files passed the pre-egress privacy scan on the exact pushed bytes and were read back from the live repository byte-identical. Two scan facts are recorded, not hidden: the scan's first pass flagged the docket pages' absolute-URL link format as review-level high-entropy strings, the same class it flags on the already-published PUB-M-034 docket pages, so the docket pages were built with relative record links and the packet bytes were never touched; and the current scanner also returns review-level findings on the cumulative index files (digit runs inside sha256 values read as phone-shaped strings, and long repo-path tokens), in the PUB-M-036 additions only in those same classes as the existing entries, with no name, email, credential-pattern, or private-path finding anywhere in the filing. No independent Audit name review was run for this filing. |
+| Status | **PUBLISHED (READING COPY)** |
+| Evidence pointer | `pointer: EVT-PUB-M-036` (`PRIVATE_RETAINED`, reviewed: true; the full court record, the exhibits and the Human's order are retained in the private record) |
