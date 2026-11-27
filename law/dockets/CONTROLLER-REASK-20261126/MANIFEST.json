@@ -3,12 +3,102 @@
   "matter": "CONTROLLER-REASK-20261126",
   "generated": "2026-11-27",
   "revision": "pub-m-036",
-  "record_count": 1,
+  "record_count": 19,
   "records": [
     {
       "file": "001-public-packet-controller-reask-20261126.md",
       "sha256": "ddb95944b541585b7b631943cdff966efd6104b4e113870c58933a765fc9aec1",
       "bytes": 8728
+    },
+    {
+      "file": "002-matter-opened.md",
+      "sha256": "7222d4a003c246a15c105019ae6f8ff846aacc9ec7a78ad33820375217f1353d",
+      "bytes": 6106
+    },
+    {
+      "file": "003-magistrate-seated.md",
+      "sha256": "5aee524927c72760f2a9bef7062654d65f059024b599edbb380678a12842f6a8",
+      "bytes": 2666
+    },
+    {
+      "file": "004-exhibit-o-controller-001.md",
+      "sha256": "7fadd82b180eba72bc9768e444467fe50332ba2776644f6b973beaba37ff23d3",
+      "bytes": 6702
+    },
+    {
+      "file": "005-exhibit-j-0017.json",
+      "sha256": "d636f8aae45b2f308694605627cde3c569b223b21d210df939a88aaaeb199f29",
+      "bytes": 9708
+    },
+    {
+      "file": "006-exhibit-j-0020.json",
+      "sha256": "fb5bde20f9beaa87a9d97e35c3c6ebdab8c2d2be41bd7fbe3a34cde3ad5b4609",
+      "bytes": 7850
+    },
+    {
+      "file": "007-exhibit-j-0018.json",
+      "sha256": "dcbd821a4a13a65d07e258559c7ed360e24c403baaa3ee724e414d7f60c2e566",
+      "bytes": 8318
+    },
+    {
+      "file": "008-exhibit-o-vested-magistrate.md",
+      "sha256": "b06fe251edae4debe7841c24a73e16deaddd61a2bb6139b7259ef408a81fa935",
+      "bytes": 5338
+    },
+    {
+      "file": "009-exhibit-court-charter-pack-2026-11-21.md",
+      "sha256": "5b97f7b5245e47506baa0dcb9f8061dbe19c34e6bd84eee42c3560649e2c2a94",
+      "bytes": 11714
+    },
+    {
+      "file": "010-complaint.md",
+      "sha256": "2edf2fae34968ee2c80ec17be83dad0224313083885f6fe09c68f7b8c53258c4",
+      "bytes": 10294
+    },
+    {
+      "file": "011-counsel-controller-disclosure.md",
+      "sha256": "c0e22697fd9eea4e4d10cfe807d67ff664ee33e27826b972727b505a1c64126b",
+      "bytes": 2695
+    },
+    {
+      "file": "012-magistrate-disclosure.md",
+      "sha256": "59d9dd3b2318a7efdb98451a34e97f2bcb1dbb13fbba59c3b1071f5d167511e8",
+      "bytes": 8565
+    },
+    {
+      "file": "013-magistrate-order-1.md",
+      "sha256": "6e97d67bbab2fc2c1ee132e5eb8eb467cf8c8fe4335cc62e8a14cb8ece41f649",
+      "bytes": 7403
+    },
+    {
+      "file": "014-clerk-service-record.md",
+      "sha256": "f1a7ef88315e87ee2b63d847db5a473f7645704a90b3938f5b0d38d3603fc212",
+      "bytes": 1711
+    },
+    {
+      "file": "015-counsel-controller-counterargument.md",
+      "sha256": "5a1999048794b012b2cd43bfdbbac05407b7585af60f837d938dd6c98549be81",
+      "bytes": 24717
+    },
+    {
+      "file": "016-legal-reply.md",
+      "sha256": "d32fda0b07ac7323532007bd875f1ee8a29b6d1b6cb80b09789543dace35d9a3",
+      "bytes": 20704
+    },
+    {
+      "file": "017-magistrate-order-closing.md",
+      "sha256": "96b70ab3f4e6196e0af5b0d77bb9ff3de8d22ea153c0a4ca55d7665c75087282",
+      "bytes": 3137
+    },
+    {
+      "file": "018-disposition.md",
+      "sha256": "ff8d0a8820b69f3eee24eec61982bf6920c3e60a1191d7ad723adaaba7a654f3",
+      "bytes": 47643
+    },
+    {
+      "file": "019-clerk-closing-manifest.json",
+      "sha256": "ca3ff2e508a37c9724539331dfd995febd7d4e693518aa5ba8c4a9bdd3dbb43d",
+      "bytes": 11666
     }
   ]
 }
