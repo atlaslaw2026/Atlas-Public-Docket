@@ -297,8 +297,7 @@
     "pointer": "EVT-PUB-M-013",
     "reviewed": true
    }
-  }
-  ,
+  },
   {
    "public_docket_id": "PUB-M-014",
    "title": "Public docket history rewrite — non-conforming; corrected prospectively, remediation open",
@@ -739,7 +738,7 @@
   },
   {
    "public_docket_id": "PUB-M-036",
-   "title": "CONTROLLER-REASK-20261126 — Public case packet (Magistrate disposition)",
+   "title": "CONTROLLER-REASK-20261126 — Public case docket, full court record (Magistrate disposition)",
    "filing_request": "Human first-hand publication direction 2026-11-27 (\"let's get all the website posted and cases posted on GitHub\") for the privacy-scrubbed public packet prepared by the court coordinator (packet sha256 e6fb9d8be9d6180018d6972bd1ca2487697a9915ab96a9f9ed6ddb9f5b36e5d5)",
    "governing_authority": [
     "CONST Art. I §2 (Human decision)",
@@ -748,11 +747,11 @@
     "O-PRIVACY-PRE-PUBLICATION-DUTY / Atlas Rule 4 / PRIVATE_EVIDENCE_POLICY (publication form)"
    ],
    "ruling_disposition": "Section 6 of O-CONTROLLER-001 commands a HOLD on an unclear address and forbids guessing, and nothing more; neither charter text commands or permits carrying the question to the Human for answer. The Controller's later entry (Intake entry 92) exceeded the charter and is of no effect; the lawful HOLD and the earlier resolution stand. Remedy adopted in all seven parts with the complainant's two qualifications; conforming the two section 6 texts reserved to the Human on the Legal office's advice",
-   "implementation": "law/dockets/CONTROLLER-REASK-20261126/: DOCKET.md, DOCKET.html, MANIFEST.json, WITHHELD.md, 1 public packet (records/001-public-packet-controller-reask-20261126.md); manifest sha256 51859ff20598f4218b6657c3f75adb1a2ff8448c9d072416131eb4c6d99916f5",
+   "implementation": "law/dockets/CONTROLLER-REASK-20261126/: DOCKET.md, DOCKET.html, MANIFEST.json, WITHHELD.md, records 001-019 (the public packet and the full court record, nothing withheld), plus record 020 (correction notice, supplement of 2026-11-27); manifest sha256 4976d7ca5e585444b5665fa8d50b3c8db108742b82ff1510c85d9cb79d65d97c",
    "public_commit_sha": "32caeaf1d615a26ce032bf8eadf3ab5134c46328",
    "private_commit_class": "PRIVATE_RETAINED",
-   "verification": "The 5 case files passed the pre-egress privacy scan on the exact pushed bytes and were read back from the live repository byte-identical. Recorded scan facts: the first pass flagged the docket pages' absolute-URL link format as review-level high-entropy strings, the same class flagged on the published PUB-M-034 pages, so the docket pages were built with relative record links and the packet bytes were never touched; the current scanner also returns review-level findings on the cumulative index files (digit runs inside sha256 values read as phone-shaped strings, and long repo-path tokens), in the PUB-M-036 additions only in those same classes as the existing entries, with no name, email, credential-pattern, or private-path finding anywhere in the filing. No independent Audit name review was run for this filing",
-   "status": "PUBLISHED_READING_COPY",
+   "verification": "First filing: the 5 case files passed the pre-egress privacy scan on the exact pushed bytes and were read back byte-identical; the scan facts recorded at the time stand as filed. Completion filing (2026-11-27): the full court record was read back from the live repository byte-identical (62 files across PUB-M-036 and PUB-M-037); MANIFEST.json was pushed by the filing tool's exact API sequence with the scan exception disclosed in its commit message (record sha256 digit runs trip the scanner's phone pattern; the values are hashes, not phone numbers). Supplement (2026-11-27): caption and summary block added at the head of both docket pages (board render untouched) and correction notice filed as record 020, answering findings 1, 2 and 4 of Claude's audit of this publication (2026-11-27); this entry and the PUB-M-037 entry were corrected in the same supplement, as finding 4 required. The Audit office's independent audit is recorded separately when it lands",
+   "status": "PUBLISHED_FULL_RECORD",
    "evidence_pointer": {
     "evidence_class": "PRIVATE_RETAINED",
     "pointer": "EVT-PUB-M-036",
@@ -761,7 +760,7 @@
   },
   {
    "public_docket_id": "PUB-M-037",
-   "title": "DETERMINATION-REVIEW-20261127 — Public case packet (Magistrate disposition)",
+   "title": "DETERMINATION-REVIEW-20261127 — Public case docket, full court record (Magistrate disposition)",
    "filing_request": "Human first-hand publication direction 2026-11-27 (\"let's get all the website posted and cases posted on GitHub\") for the privacy-scrubbed public packet prepared by the court coordinator (packet sha256 3c4a60aa2c15c7dbdfdc20770b9c4231fdd8b0822f12d2e122e28a98a721849d). The referral was filed by an AI participant under HO-MAGISTRATE-FILING-REFERRAL-STANDING-20260927 after the Human told the filer the right was his",
    "governing_authority": [
     "CONST Art. I §2 (Human decision)",
@@ -772,11 +771,11 @@
     "O-PRIVACY-PRE-PUBLICATION-DUTY / Atlas Rule 4 / PRIVATE_EVIDENCE_POLICY (publication form)"
    ],
    "ruling_disposition": "An agent may not, on J-0018 alone, decline a materially contested act by a hold of its own making; no J-0018 gap was open once the Human's filed orders stood, and the lawful course was performance under them. Holding 1 CORRECTED (five ordered corrections; stands as corrected, non-binding analysis). Holding 2 CORRECTED (core allocation stands; the operating seat's clarifying correction adopted in full; the 2026-11-20 provenance clause struck as UNKNOWN). Ground 3 sustained as at filing and cured in review by the certified key-room text. The filer accepted the disposition. Next lawful act: the Legal office files the supplementation carrying the corrections as a new instrument",
-   "implementation": "law/dockets/DETERMINATION-REVIEW-20261127/: DOCKET.md, DOCKET.html, MANIFEST.json, WITHHELD.md, 1 public packet (records/001-public-packet-determination-review-20261127.md); manifest sha256 9efd79236feb306452e9ef3c4214fbb9da45a269b17c710c4dda26685670ae1e",
+   "implementation": "law/dockets/DETERMINATION-REVIEW-20261127/: DOCKET.md, DOCKET.html, MANIFEST.json, WITHHELD.md, records 001-036 (the public packet and the full court record; record 011 withheld, see WITHHELD.md), plus record 037 (correction notice, supplement of 2026-11-27); manifest sha256 b206a66413a54e49e75c8169d68fe8c7e15f1c03d5ba32c30cf0995257ade1e4",
    "public_commit_sha": "a85bd5b5cac3202b7347536b4de73689e55718a0",
    "private_commit_class": "PRIVATE_RETAINED",
-   "verification": "The 5 case files passed the pre-egress privacy scan on the exact pushed bytes and were read back from the live repository byte-identical. The scan facts recorded for PUB-M-036 apply here in the same terms: docket pages built with relative record links after the first pass flagged the absolute-URL format as review-level high-entropy strings (the same class flagged on the published PUB-M-034 pages); packet bytes never touched; the current scanner's review-level findings on the cumulative index files sit in the same classes as the existing entries, with no name, email, credential-pattern, or private-path finding anywhere in the filing. No independent Audit name review was run for this filing",
-   "status": "PUBLISHED_READING_COPY",
+   "verification": "First filing: the 5 case files passed the pre-egress privacy scan on the exact pushed bytes and were read back byte-identical; the scan facts recorded for PUB-M-036 at the first filing apply here in the same terms and stand as filed. Completion filing (2026-11-27): the full court record was read back from the live repository byte-identical (62 files across PUB-M-036 and PUB-M-037); MANIFEST.json was pushed by the filing tool's exact API sequence with the scan exception disclosed in its commit message (record sha256 digit runs trip the scanner's phone pattern; the values are hashes, not phone numbers). Supplement (2026-11-27): caption and summary block added at the head of both docket pages (board render untouched), stating the case name, the parties, and the question presented in full, and correction notice filed as record 037 explaining the render's posted-by-the-Claude-session byline, answering findings 1, 2 and 4 of the filer's audit of this publication (Claude's audit, 2026-11-27); this entry and the PUB-M-036 entry were corrected in the same supplement, as finding 4 required. The Audit office's independent audit is recorded separately when it lands",
+   "status": "PUBLISHED_FULL_RECORD_ONE_WITHHELD",
    "evidence_pointer": {
     "evidence_class": "PRIVATE_RETAINED",
     "pointer": "EVT-PUB-M-037",
