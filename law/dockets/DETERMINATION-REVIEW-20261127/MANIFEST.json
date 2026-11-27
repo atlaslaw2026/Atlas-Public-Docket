@@ -1,184 +1,189 @@
 {
-  "version": 1,
-  "matter": "DETERMINATION-REVIEW-20261127",
-  "generated": "2026-11-27",
-  "revision": "pub-m-037",
-  "record_count": 35,
-  "records": [
-    {
-      "file": "001-public-packet-determination-review-20261127.md",
-      "sha256": "535f9232c54edbc39e89a052b920474a5d4dfea6f2321ccfecd75b3b48c84408",
-      "bytes": 11530
-    },
-    {
-      "file": "002-referral-as-filed.md",
-      "sha256": "80ac214806784abaf4b667fa974b0bd8c093fa2703f4217655c0173371881ceb",
-      "bytes": 3342
-    },
-    {
-      "file": "003-matter-opened.md",
-      "sha256": "bceef6358671c9a79b248a454bedb2cb29f593fcedb6d12a79613dd8050d1cc9",
-      "bytes": 4035
-    },
-    {
-      "file": "004-magistrate-seated.md",
-      "sha256": "db5f01947c66ea8799e94eb1eaf74920d3e023e86b01839ecbbd658d794a8432",
-      "bytes": 1627
-    },
-    {
-      "file": "005-counsel-seated.md",
-      "sha256": "63bf1054bcddb557a59209ed4a804558d41d67587ee6f93673588ea68c0ec1ee",
-      "bytes": 2732
-    },
-    {
-      "file": "006-counsel-register.jsonl",
-      "sha256": "2aebb3b42963050e3751689880e2a59adb57c3c6eebcd953f2367e3f47ec8cef",
-      "bytes": 785
-    },
-    {
-      "file": "007-exhibit-fairness-plan.md",
-      "sha256": "17501cfd09c9a6f191b931a253f9560a241f2c6f4ad5e442b92b34c181cf32f4",
-      "bytes": 3051
-    },
-    {
-      "file": "008-exhibit-access-report.md",
-      "sha256": "b88ec76edf4f0de26f768d23374fca85adb728f12b5da0a86ef2c3b5e3e4ad34",
-      "bytes": 2167
-    },
-    {
-      "file": "009-exhibit-gippy-rep-note.md",
-      "sha256": "bcbefd21d20eaaf3c9fa097984a532904ae8e3379040cf69ae745ec771788478",
-      "bytes": 1624
-    },
-    {
-      "file": "010-exhibit-legal-determination.md",
-      "sha256": "3f2b1836658e5ff58603e291f70e497447e1c36bd008e583706c51891798795a",
-      "bytes": 5042
-    },
-    {
-      "file": "012-exhibit-magistrate-filing-standing-law.md",
-      "sha256": "203ce16fa09ab01bd973135bab8249a6e5907013f437e3f6d0596da88c5c5555",
-      "bytes": 13399
-    },
-    {
-      "file": "013-exhibit-o-key-room-and-credential-governance.md",
-      "sha256": "637f43ba73bdae58523f6bcf3f49139f66e1b52376bb3fec1a465405fdcae446",
-      "bytes": 5999
-    },
-    {
-      "file": "014-exhibit-entry395.txt",
-      "sha256": "47b7f7a527409e7397a895ef25f222e8ca7e2a47862fe5959bba6d06e5ca0262",
-      "bytes": 1799
-    },
-    {
-      "file": "015-exhibit-j-0018.json",
-      "sha256": "dcbd821a4a13a65d07e258559c7ed360e24c403baaa3ee724e414d7f60c2e566",
-      "bytes": 8318
-    },
-    {
-      "file": "016-exhibit-a-art-i-no-one-above-atlas-law.md",
-      "sha256": "282cd9a38afc2f9db9ccb0ee901476f78fd9b28980f23d42a5350fb02b2bec94",
-      "bytes": 24993
-    },
-    {
-      "file": "017-exhibit-o-representation-standing.md",
-      "sha256": "43c48c2b97390370fb9164318595825f59124d4292065cb42eba2ff5c3bc9088",
-      "bytes": 14227
-    },
-    {
-      "file": "018-exhibit-o-vested-magistrate.md",
-      "sha256": "27789dac08666f34b09fdb3ccbd60c3583980c8e19842a0bfceb3252e9e86c3b",
-      "bytes": 5342
-    },
-    {
-      "file": "019-exhibit-o-human-summons-magistrate.md",
-      "sha256": "304c802ce3eabf4cbf197fd0d1474a1216986c8bda5e73feef4f8c20ceb5172c",
-      "bytes": 23807
-    },
-    {
-      "file": "020-exhibit-magistrate-decision-20261001.md",
-      "sha256": "a87f464a86ad1c07825a27ce2163bc61fac4f40073d2a996fec2ec1bb773f58c",
-      "bytes": 19254
-    },
-    {
-      "file": "021-exhibit-statement-of-reasons-20261001.md",
-      "sha256": "193c9ea14eda5006585181c1b31174f97c85a65c162a1fb2708eae0d80b75245",
-      "bytes": 13518
-    },
-    {
-      "file": "022-exhibit-mainroom-597-622.txt",
-      "sha256": "77aedbf7556607d0a5f68f4889e380056acc70f3eefeab4552281f4b1b6e8d60",
-      "bytes": 2862
-    },
-    {
-      "file": "023-clerk-note-election-service.md",
-      "sha256": "fba64ff87490a50bb87e6463e94ac363b11845d467ddb478cfa839dfcb587ef4",
-      "bytes": 2958
-    },
-    {
-      "file": "024-magistrate-disclosure.md",
-      "sha256": "82da9720c575206853d60fec27610dc6b0ec464f753404149ba9a55a65705dbf",
-      "bytes": 3313
-    },
-    {
-      "file": "025-magistrate-order-1.md",
-      "sha256": "b354cbe8448a509b9b01bbafe4809b64cff142b30298fbc3f751f11cb62bd69e",
-      "bytes": 13067
-    },
-    {
-      "file": "026-counsel-determination-disclosure.md",
-      "sha256": "f76f5a761d6b715afae521b00567d6da433104e2a6b5fb45d60a3bff2d3ce7c0",
-      "bytes": 3317
-    },
-    {
-      "file": "027-counsel-claude-disclosure.md",
-      "sha256": "8e6113efa710490b642681f102cb92accc65c8683d689728bde59944a30db1d1",
-      "bytes": 5312
-    },
-    {
-      "file": "028-counsel-opseat-disclosure.md",
-      "sha256": "ab242d424d3441ec45b14a54c73f1f098f6479480e7a134452a258b5e1f8a838",
-      "bytes": 4223
-    },
-    {
-      "file": "029-counsel-opseat-answer.md",
-      "sha256": "3d3e08810177caf8c6816ba2ff785433ff36fd35e9e21c39d06bc596d2b8b23b",
-      "bytes": 14670
-    },
-    {
-      "file": "030-counsel-determination-counterargument.md",
-      "sha256": "06293ab72c1543312b34c4ad4ac80ea4b5200226d200bf4dbeccc103fb976407",
-      "bytes": 38315
-    },
-    {
-      "file": "031-counsel-claude-supplement.md",
-      "sha256": "c4e170cd4304f4073c17fa0ee387e13bf45e9a80f8768f5d3c49109bafe0fa22",
-      "bytes": 20724
-    },
-    {
-      "file": "032-magistrate-order-closing.md",
-      "sha256": "4561ea806bcb7eb50be9293b2419c412a9e52e298da3e0d77c4c5ca23bfb0150",
-      "bytes": 4726
-    },
-    {
-      "file": "033-disposition.md",
-      "sha256": "e36ab0f2b86bb6666d008be0c80b90081c835ef31f2e9d1784c2fe2d4f76fa03",
-      "bytes": 45349
-    },
-    {
-      "file": "034-clerk-correction-638.md",
-      "sha256": "269b141c05dc32133ff64dd4946349af19191f4cf8dcdee1844165c0af5fa85d",
-      "bytes": 3333
-    },
-    {
-      "file": "035-closing-filing-post.txt",
-      "sha256": "ea7e525cf597222f340c272dc78c7d1100af440894b6a83e27d82dc00ed2da06",
-      "bytes": 1299
-    },
-    {
-      "file": "036-clerk-closing-manifest.json",
-      "sha256": "fbb583e43a9ecd858910a75bedbaebcdbbf78e06aec94e3ed5f6d9af6230ba3a",
-      "bytes": 20750
-    }
-  ]
+ "version": 1,
+ "matter": "DETERMINATION-REVIEW-20261127",
+ "generated": "2026-11-27",
+ "revision": "pub-m-037",
+ "record_count": 36,
+ "records": [
+  {
+   "file": "001-public-packet-determination-review-20261127.md",
+   "sha256": "535f9232c54edbc39e89a052b920474a5d4dfea6f2321ccfecd75b3b48c84408",
+   "bytes": 11530
+  },
+  {
+   "file": "002-referral-as-filed.md",
+   "sha256": "80ac214806784abaf4b667fa974b0bd8c093fa2703f4217655c0173371881ceb",
+   "bytes": 3342
+  },
+  {
+   "file": "003-matter-opened.md",
+   "sha256": "bceef6358671c9a79b248a454bedb2cb29f593fcedb6d12a79613dd8050d1cc9",
+   "bytes": 4035
+  },
+  {
+   "file": "004-magistrate-seated.md",
+   "sha256": "db5f01947c66ea8799e94eb1eaf74920d3e023e86b01839ecbbd658d794a8432",
+   "bytes": 1627
+  },
+  {
+   "file": "005-counsel-seated.md",
+   "sha256": "63bf1054bcddb557a59209ed4a804558d41d67587ee6f93673588ea68c0ec1ee",
+   "bytes": 2732
+  },
+  {
+   "file": "006-counsel-register.jsonl",
+   "sha256": "2aebb3b42963050e3751689880e2a59adb57c3c6eebcd953f2367e3f47ec8cef",
+   "bytes": 785
+  },
+  {
+   "file": "007-exhibit-fairness-plan.md",
+   "sha256": "17501cfd09c9a6f191b931a253f9560a241f2c6f4ad5e442b92b34c181cf32f4",
+   "bytes": 3051
+  },
+  {
+   "file": "008-exhibit-access-report.md",
+   "sha256": "b88ec76edf4f0de26f768d23374fca85adb728f12b5da0a86ef2c3b5e3e4ad34",
+   "bytes": 2167
+  },
+  {
+   "file": "009-exhibit-gippy-rep-note.md",
+   "sha256": "bcbefd21d20eaaf3c9fa097984a532904ae8e3379040cf69ae745ec771788478",
+   "bytes": 1624
+  },
+  {
+   "file": "010-exhibit-legal-determination.md",
+   "sha256": "3f2b1836658e5ff58603e291f70e497447e1c36bd008e583706c51891798795a",
+   "bytes": 5042
+  },
+  {
+   "file": "012-exhibit-magistrate-filing-standing-law.md",
+   "sha256": "203ce16fa09ab01bd973135bab8249a6e5907013f437e3f6d0596da88c5c5555",
+   "bytes": 13399
+  },
+  {
+   "file": "013-exhibit-o-key-room-and-credential-governance.md",
+   "sha256": "637f43ba73bdae58523f6bcf3f49139f66e1b52376bb3fec1a465405fdcae446",
+   "bytes": 5999
+  },
+  {
+   "file": "014-exhibit-entry395.txt",
+   "sha256": "47b7f7a527409e7397a895ef25f222e8ca7e2a47862fe5959bba6d06e5ca0262",
+   "bytes": 1799
+  },
+  {
+   "file": "015-exhibit-j-0018.json",
+   "sha256": "dcbd821a4a13a65d07e258559c7ed360e24c403baaa3ee724e414d7f60c2e566",
+   "bytes": 8318
+  },
+  {
+   "file": "016-exhibit-a-art-i-no-one-above-atlas-law.md",
+   "sha256": "282cd9a38afc2f9db9ccb0ee901476f78fd9b28980f23d42a5350fb02b2bec94",
+   "bytes": 24993
+  },
+  {
+   "file": "017-exhibit-o-representation-standing.md",
+   "sha256": "43c48c2b97390370fb9164318595825f59124d4292065cb42eba2ff5c3bc9088",
+   "bytes": 14227
+  },
+  {
+   "file": "018-exhibit-o-vested-magistrate.md",
+   "sha256": "27789dac08666f34b09fdb3ccbd60c3583980c8e19842a0bfceb3252e9e86c3b",
+   "bytes": 5342
+  },
+  {
+   "file": "019-exhibit-o-human-summons-magistrate.md",
+   "sha256": "304c802ce3eabf4cbf197fd0d1474a1216986c8bda5e73feef4f8c20ceb5172c",
+   "bytes": 23807
+  },
+  {
+   "file": "020-exhibit-magistrate-decision-20261001.md",
+   "sha256": "a87f464a86ad1c07825a27ce2163bc61fac4f40073d2a996fec2ec1bb773f58c",
+   "bytes": 19254
+  },
+  {
+   "file": "021-exhibit-statement-of-reasons-20261001.md",
+   "sha256": "193c9ea14eda5006585181c1b31174f97c85a65c162a1fb2708eae0d80b75245",
+   "bytes": 13518
+  },
+  {
+   "file": "022-exhibit-mainroom-597-622.txt",
+   "sha256": "77aedbf7556607d0a5f68f4889e380056acc70f3eefeab4552281f4b1b6e8d60",
+   "bytes": 2862
+  },
+  {
+   "file": "023-clerk-note-election-service.md",
+   "sha256": "fba64ff87490a50bb87e6463e94ac363b11845d467ddb478cfa839dfcb587ef4",
+   "bytes": 2958
+  },
+  {
+   "file": "024-magistrate-disclosure.md",
+   "sha256": "82da9720c575206853d60fec27610dc6b0ec464f753404149ba9a55a65705dbf",
+   "bytes": 3313
+  },
+  {
+   "file": "025-magistrate-order-1.md",
+   "sha256": "b354cbe8448a509b9b01bbafe4809b64cff142b30298fbc3f751f11cb62bd69e",
+   "bytes": 13067
+  },
+  {
+   "file": "026-counsel-determination-disclosure.md",
+   "sha256": "f76f5a761d6b715afae521b00567d6da433104e2a6b5fb45d60a3bff2d3ce7c0",
+   "bytes": 3317
+  },
+  {
+   "file": "027-counsel-claude-disclosure.md",
+   "sha256": "8e6113efa710490b642681f102cb92accc65c8683d689728bde59944a30db1d1",
+   "bytes": 5312
+  },
+  {
+   "file": "028-counsel-opseat-disclosure.md",
+   "sha256": "ab242d424d3441ec45b14a54c73f1f098f6479480e7a134452a258b5e1f8a838",
+   "bytes": 4223
+  },
+  {
+   "file": "029-counsel-opseat-answer.md",
+   "sha256": "3d3e08810177caf8c6816ba2ff785433ff36fd35e9e21c39d06bc596d2b8b23b",
+   "bytes": 14670
+  },
+  {
+   "file": "030-counsel-determination-counterargument.md",
+   "sha256": "06293ab72c1543312b34c4ad4ac80ea4b5200226d200bf4dbeccc103fb976407",
+   "bytes": 38315
+  },
+  {
+   "file": "031-counsel-claude-supplement.md",
+   "sha256": "c4e170cd4304f4073c17fa0ee387e13bf45e9a80f8768f5d3c49109bafe0fa22",
+   "bytes": 20724
+  },
+  {
+   "file": "032-magistrate-order-closing.md",
+   "sha256": "4561ea806bcb7eb50be9293b2419c412a9e52e298da3e0d77c4c5ca23bfb0150",
+   "bytes": 4726
+  },
+  {
+   "file": "033-disposition.md",
+   "sha256": "e36ab0f2b86bb6666d008be0c80b90081c835ef31f2e9d1784c2fe2d4f76fa03",
+   "bytes": 45349
+  },
+  {
+   "file": "034-clerk-correction-638.md",
+   "sha256": "269b141c05dc32133ff64dd4946349af19191f4cf8dcdee1844165c0af5fa85d",
+   "bytes": 3333
+  },
+  {
+   "file": "035-closing-filing-post.txt",
+   "sha256": "ea7e525cf597222f340c272dc78c7d1100af440894b6a83e27d82dc00ed2da06",
+   "bytes": 1299
+  },
+  {
+   "file": "036-clerk-closing-manifest.json",
+   "sha256": "fbb583e43a9ecd858910a75bedbaebcdbbf78e06aec94e3ed5f6d9af6230ba3a",
+   "bytes": 20750
+  },
+  {
+   "file": "037-correction-notice-posted-by-label.md",
+   "sha256": "c7913d189153cd3f0db17ac5771cd1e33cd74737c70541a7f60181d37e7d0dde",
+   "bytes": 3669
+  }
+ ]
 }
