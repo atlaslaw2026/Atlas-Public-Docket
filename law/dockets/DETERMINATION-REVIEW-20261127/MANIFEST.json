@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "matter": "DETERMINATION-REVIEW-20261127",
+  "generated": "2026-11-27",
+  "revision": "pub-m-037",
+  "record_count": 1,
+  "records": [
+    {
+      "file": "001-public-packet-determination-review-20261127.md",
+      "sha256": "535f9232c54edbc39e89a052b920474a5d4dfea6f2321ccfecd75b3b48c84408",
+      "bytes": 11530
+    }
+  ]
+}
