@@ -463,6 +463,11 @@
    "id": "ADOPTION-O-HUMAN-SUMMONS-MAGISTRATE-20261015",
    "title": "Human Order adopting O-HUMAN-SUMMONS-MAGISTRATE (PUB-M-016)",
    "public_body": true
+  },
+  {
+   "id": "O-RELAYED-INSTRUCTION-AUTHORITY",
+   "title": "O-RELAYED-INSTRUCTION-AUTHORITY — Order Adopting the Relayed-Instruction Rule (Notice, Not Authority) (ADOPTED 2026-11-19)",
+   "public_body": true
   }
  ],
  "authoritative_for_law": false
