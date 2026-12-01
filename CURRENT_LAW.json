@@ -6,16 +6,16 @@
   "constitution_effective_utc": "2026-08-27T14:50:00-07:00",
   "constitution_text": "law/constitution/ATLAS_CONSTITUTION.md",
   "constitution_ratification_order": "O-ATLAS-CONSTITUTION-RATIFICATION",
-  "current_sha": "9fb60fa0bf2d983d4c7f781c3df35cd4cc0ae982",
+  "current_sha": "2062c8de38135515c28967519f8dfd01b2d0d909",
   "current_sha_pointer_hygiene": {
-    "updated_utc": "2026-08-30T01:30:05+00:00",
-    "job_id": "JOB_GOV_ARGUMENT_COUNTERARGUMENT_ADVOCACY",
-    "prior_current_sha_field": "e20a5cd8116aa32910a61a5dca700fb895fd9507",
-    "prior_current_sha_status": "LAGGED_ANCESTOR_MISSING_J-0022_NOT_COMPETING_LAW",
-    "live_git_head_at_hygiene_inspect": "9fb60fa0bf2d983d4c7f781c3df35cd4cc0ae982",
-    "judgment_set_commit": "9fb60fa0bf2d983d4c7f781c3df35cd4cc0ae982",
+    "updated_utc": "2026-12-01T19:32:00+00:00",
+    "job_id": "HUMAN_JUDGMENT_2026-12-01_J-0023_AUTHORITY_LAW",
+    "prior_current_sha_field": "9fb60fa0bf2d983d4c7f781c3df35cd4cc0ae982",
+    "prior_current_sha_status": "ANCESTOR_CONTAINS_J-0001_TO_J-0022_MISSING_J-0023_NOT_COMPETING_LAW",
+    "live_git_head_at_hygiene_inspect": "2062c8de38135515c28967519f8dfd01b2d0d909",
+    "judgment_set_commit": "2062c8de38135515c28967519f8dfd01b2d0d909",
     "history_not_rewritten": true,
-    "note": "e20a5cd8116aa32910a61a5dca700fb895fd9507 is an ancestor of 9fb60fa0bf2d983d4c7f781c3df35cd4cc0ae982. 9fb60fa0bf2d983d4c7f781c3df35cd4cc0ae982 contains ACTIVE J-0022. current_sha names that judgment-set commit. A later pointer-hygiene descendant of HEAD is not competing law. The operative Constitution is a separate pointer (constitution_authority); it is not inside the judgment-set SHA."
+    "note": "9fb60fa0bf2d983d4c7f781c3df35cd4cc0ae982 is an ancestor of 2062c8de38135515c28967519f8dfd01b2d0d909. 2062c8de38135515c28967519f8dfd01b2d0d909 contains ACTIVE J-0023 and its Annex A, the Seat Authority Schedule. current_sha names that judgment-set commit. A later pointer-hygiene descendant of HEAD is not competing law. The operative Constitution is a separate pointer (constitution_authority); it is not inside the judgment-set SHA."
   },
   "cutover_sha": "4c19d8ce14422e2f3387ca18578d30c13bfdb9fa",
   "cutover_sha_is_not_live_pointer": true,
@@ -26,7 +26,7 @@
     "j0010_loads": "ACTIVE judgments from git show {current_sha}:law/judgments AND from disk law/judgments; sets must match",
     "pinned_sha_role": "judgment-set commit \u2014 exclusive SHA checkout of current_sha must include the same ACTIVE ids as disk",
     "fail_closed_on_set_mismatch": true,
-    "note": "J-0022 is in 9fb60fa0bf2d983d4c7f781c3df35cd4cc0ae982. Disk and SHA paths must agree. Lagged e20a5cd is historical, not current."
+    "note": "J-0023 is in 2062c8de38135515c28967519f8dfd01b2d0d909. Disk and SHA paths must agree. Lagged 9fb60fa is historical, not current."
   },
   "judgment_authority": "law/judgments/",
   "judgment_template": "law/JUDGMENT_TEMPLATE.md",
