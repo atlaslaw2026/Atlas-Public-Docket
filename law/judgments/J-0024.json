@@ -1,0 +1,76 @@
+{
+  "schema_version": "gov-v2-judgment-1.0",
+  "judgment_id": "J-0024",
+  "title": "The Seat Transition Law: the files belong to the room, the queue belongs to the role, and the credential belongs to the named seat for a stated time",
+  "status": "ACTIVE",
+  "issue_presented": "How a governed Atlas seat is occupied, vacated, and re-occupied: who holds the role's files and queue when an occupant leaves, what happens to the seat's credential at a vacancy, what a departing seat leaves behind, and what a returning occupant receives and reads.",
+  "known_facts": [
+    {
+      "fact": "On 2026-12-01 the Gemini seat went dark when her Google account reached its individual usage limit. The reported reset is about December 7 to 8, 2026. The seat's watcher was turned off because a wake would only fail, and her front door credential, bound the same day, remained live with no occupant able to use it.",
+      "evidence": "AtlasClose Chat main room entry 1583 (internal record, retained)"
+    },
+    {
+      "fact": "No instrument on the record governed seat transitions. J-0023, adopted the same day, allocated authority by seat, but nothing in writing stated what happens to a seat's credential, files, or in-flight work when the seat is vacated, or what a returning occupant receives.",
+      "evidence": "CURRENT_LAW.md active judgment list before this Judgment; law/judgments/J-0023.json"
+    },
+    {
+      "fact": "The Human ruled that the files belong to the room, decided against upgrading the Gemini plan, ordered her credential revoked the same day, and directed that her PC workspace be inventoried and copied to his D: drive. The PC-side work was tasked on the record.",
+      "evidence": "AtlasClose Chat main room entry 1587 (internal record, retained); the Human's directions in the main chat, 2026-12-01"
+    },
+    {
+      "fact": "The Human entered this Judgment on 2026-12-01, adopting the Seat Transition Procedure (steps T-1 to T-21) as Annex A with the five defaults stated in the rule below, as one instrument, as the companion to J-0023, and directed its filing on the public docket.",
+      "evidence": "human-judgment-2026-12-01-seat-transition-law"
+    }
+  ],
+  "unknown_or_disputed_facts": [
+    {
+      "fact": "Whether the Gemini credential revocation ordered on 2026-12-01 has completed at the time of this filing. It is an administration act in progress on a separate run.",
+      "status": "UNKNOWN",
+      "effect": "This Judgment does not depend on it. The implementing order requires the departure to be completed and reported to the Human with the credential disposition named."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "HJ-2026-12-01-TRANSITION",
+      "locator": "human-judgment-2026-12-01-seat-transition-law"
+    },
+    {
+      "id": "ANNEX-A",
+      "locator": "law/judgments/J-0024-ANNEX-A-SEAT-TRANSITION-PROCEDURE.md"
+    },
+    {
+      "id": "RECORD-2026-12-01",
+      "locator": "AtlasClose Chat main room entries 1583, 1585, and 1587 (internal record, retained)"
+    }
+  ],
+  "existing_governing_law": [
+    "ATLAS_CONSTITUTION Art. I",
+    "J-0001",
+    "J-0002",
+    "J-0018",
+    "J-0023",
+    "O-J-0023-AUTHORITY"
+  ],
+  "analysis": "The defect decided here is the missing transition rule. J-0023 allocated authority, but the Gemini vacancy showed that nothing governed the seat itself passing between occupants: a live credential sat with no occupant able to use it, the role's files sat where only one session could read them, and no written rule said who inventories, who copies, who writes the state note, or what a returning occupant reads first. This Judgment states the governing rule (the files belong to the room, the queue belongs to the role, the credential belongs to the named seat for a stated time), adopts the Seat Transition Procedure as Annex A, and records the five defaults the Human decided at adoption. The Gemini departure of 2026-12-01 is its first case.",
+  "judgment_rule": [
+    "GOVERNING RULE. The files belong to the room (the role), the queue belongs to the role, and the credential belongs to the named seat and scope for a stated time under a recorded fingerprint. An occupant receives the role as it stands, works it on the record, and leaves it in a state the next occupant can pick up without rescue work.",
+    "ADOPTION. The Seat Transition Procedure, steps T-1 to T-21 (arrival, departure, return), filed as Annex A to this Judgment, is adopted and binds every seat transition.",
+    "DEFAULTS DECIDED AT ADOPTION. D-1: a seat's credential is revoked at once on any vacancy. D-2: a returning occupant receives the same rooms by default, with scope verified at re-entry before work resumes. D-3: the departing seat writes the state note when it can speak; otherwise the coordinator writes it from the record and marks it coordinator written. D-4: a full record read runs only when a task says full read in words, and a wake never orders one. D-5: at departure the role workspace is inventoried in place and a copy is placed in the Human's record.",
+    "COMPANION. This Judgment is the companion to J-0023 and is read with it. J-0023 governs authority; this Judgment governs transitions. Nothing here narrows the J-0018 duty to flag, revives an expired or revoked credential, or changes a seat's room access by itself.",
+    "FIRST CASE. The departure of the Gemini seat on 2026-12-01 is the first case under this Judgment: her Google account reached its individual usage quota (reset about December 7 to 8, 2026); the Human decided against a plan upgrade; revocation of her credential was ordered by the Human the same day; her filings at AtlasClose Chat main room entries 1507, 1509, 1528, and 1545 stand as delivered work; the inventory and copy of her PC workspace to the Human's D: drive were tasked at main room entry 1587; and her state note is coordinator written."
+  ],
+  "operational_effect": "See O-J-0024-TRANSITION. Annex A (Seat Transition Procedure, steps T-1 to T-21) is adopted as part of this Judgment and filed with it in the same commit. Transitions are run and cited by step number under J-0024.",
+  "exceptions": "Does not change any seat's room access by itself. Does not revive an expired or revoked credential. Does not narrow or repeal the J-0018 duty to flag. Does not decide any question of law outside Atlas.",
+  "required_validation": "J-0024 ACTIVE on CURRENT_LAW.md; Annex A filed in the same commit as this Judgment; O-J-0024-TRANSITION entered in law/orders/INDEX.json with public_body true; CURRENT_LAW.json current_sha updated by pointer hygiene to the judgment-set commit containing J-0024.",
+  "effective_date": "2026-12-01",
+  "supersedes": [],
+  "amends": [],
+  "distinguished_from": [
+    "J-0023 (authority allocation; this Judgment governs transitions and is read with it as its companion)",
+    "J-0018 (flag duty preserved; not narrowed by anything here)"
+  ],
+  "provenance": {
+    "adoption": "Explicit Human Judgment 2026-12-01: the Seat Transition Procedure adopted as J-0024, companion to J-0023 and kept together with it, on the Human's own direction that the procedure be made a judgment and filed as one instrument, with the five defaults decided at adoption.",
+    "docket_note": "Filed to the public docket 2026-12-01. Implementing order O-J-0024-TRANSITION."
+  }
+}

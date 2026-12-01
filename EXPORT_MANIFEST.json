@@ -27,10 +27,11 @@
     "law/judgments/J-0020.json",
     "law/judgments/J-0021.json",
     "law/judgments/J-0022.json",
-    "law/judgments/J-0023.json"
+    "law/judgments/J-0023.json",
+    "law/judgments/J-0024.json"
   ],
   "skipped_pii": [],
-  "order_public_bodies": 62,
+  "order_public_bodies": 63,
   "order_redacted_bodies": 13,
   "projects": 16,
   "publication_notes": {

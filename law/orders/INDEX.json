@@ -473,6 +473,11 @@
    "id": "O-RELAYED-INSTRUCTION-AUTHORITY",
    "title": "O-RELAYED-INSTRUCTION-AUTHORITY — Order Adopting the Relayed-Instruction Rule (Notice, Not Authority) (ADOPTED 2026-11-19)",
    "public_body": true
+  },
+  {
+   "id": "O-J-0024-TRANSITION",
+   "title": "O-J-0024-TRANSITION",
+   "public_body": true
   }
  ],
  "authoritative_for_law": false

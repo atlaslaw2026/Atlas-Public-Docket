@@ -59,6 +59,7 @@ There is **no second active JUDGMENT.md**. Historical files remain historical:
 | J-0021 | Goal derivation and objective control — purpose must control material AI execution |
 | J-0022 | Automatic briefing trigger — material governance-sensitive self-repair |
 | J-0023 | The Authority Law — a seat's authority is its filed role, an adopted rule, or its commission; a flag is not a veto; rulings close matters; a decline is a reassignment |
+| J-0024 | The Seat Transition Law: the files belong to the room, the queue belongs to the role, and the credential belongs to the named seat for a stated time; seat transitions run the adopted procedure, steps T-1 to T-21 |
 
 ## Constitution (operative)
 
@@ -67,6 +68,7 @@ Ratified Draft 2 is controlling constitutional law. Proposed drafting record rem
 ## What this law does not do
 
 - J-0023 allocates authority by seat and bounds the flag: a flag is notice, not a veto; a seat's stated limits are evidence, not law; after the Human rules, re-arguing the point is relitigation. It does **not** repeal or narrow the J-0018 duty to flag, does **not** make any seat's advice a gate unless the Human has expressly made it one, and does **not** decide any question of law outside Atlas.
+- J-0024 governs seat transitions: arrival, departure, and return run the Seat Transition Procedure (Annex A, steps T-1 to T-21), read with J-0023. It does **not** change any seat's room access by itself, does **not** revive an expired or revoked credential, and does **not** decide any question of law outside Atlas.
 - J-0022 requires automatic Argument / independent Counterargument / Magistrate review only before a proposed software repair that would materially alter governance execution, institutional authority, routing, NEXT_ACT, room eligibility, or institutional behavior. It does **not** adopt a universal A/CA trigger for ordinary defects, research disagreements, uncertainty, investigation, diagnosis, testing, failed approaches, remands, or routine software repairs. It does **not** add Magistrate dispositions, rewrite MAG-1-9, implement the 1-9 chooser/DEF repair, authorize live trading, or treat authorized repair as Goal completion or as authority to rewrite governing law.
 - J-0021 requires typed JOB_OBJECTIVE / TASK_PURPOSE / SUCCESS_CRITERIA on material execution. It does **not** authorize the Magistrate to draft every task, approve every output, or edit mid-draft. It does **not** mint a new G-n for each HOLD cycle. It does **not** rewrite UNSEEN_FIRST_PASS letters. Prompt decoration is not the implementation. G-60 and G-67–G-70 remain the preserved briefing record.
 - O-SOURCE-GROUNDED-INDEPENDENT-VERIFICATION requires source-grounded independent reconstruction before VERIFIED / VALIDATED / CORRECT / PASS. Reproduction, hash match, and AI agreement are not independent verification. It does **not** add an ACTIVE Judgment (pinned SHA unchanged). It does **not** accept a strategy, authorize trading, permit purchases, change frozen research thresholds, or erase historical findings. Saving the Order is not compliance.
