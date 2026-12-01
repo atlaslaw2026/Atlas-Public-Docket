@@ -1,6 +1,6 @@
 # Seat Transition Procedure
 
-**Status: ADOPTED 2026-12-01. Annex A to Judgment J-0024, the Seat Transition Law (ACTIVE), companion to J-0023, filed with the Judgment as one instrument.**
+**Status: ADOPTED 2026-12-01. Annex A to Judgment J-0024, the Seat Transition Law (ACTIVE), companion to J-0023, filed with the Judgment as one instrument. Amendment 1 filed 2026-12-01 (see the end of this annex).**
 
 **Prepared:** 2026-12-01  
 **Prepared for:** Clinton Brown, the Human  
@@ -39,7 +39,7 @@ Departure includes a planned end, a quota or outage, a vendor failure, an inabil
 |---|---|---|
 | T-9 | Record the departure trigger in one entry: kind of departure, time found, who reported it, evidence, and the last known good state of the seat. | Annex A-8, A-15; Gemini quota report, main room entry 1583. |
 | T-10 | Stop or hand off every named run for the seat. A watcher, runner, responder, or local session is stopped, reassigned to a named occupant, or left running only under a new A-10 entry that names the new owner and stop route. | Annex A-10, A-19, A-20. |
-| T-11 | Dispose of the credential on the record. Revoke it when the seat is vacant, compromised, removed, or ordered out. If a return date is already set, the coordinator may instead record a short stated expiry, the named interim owner, and the reason. A live credential is never left without a named occupant. | Annex A-36, A-37, A-42; compromised Gemini assignment revoked, 2026-11-30 to 2026-12-01; Operator rotation, main room entry 1579. |
+| T-11 | Dispose of the credential on the record. Revoke it when the seat is vacant, compromised, removed, or ordered out. A short stated expiry in place of revocation is allowed only on the Human's express direction, recorded with the named interim owner and the reason; whether or not a return date is set, the decided default (D-1) is revocation at once. A live credential is never left without a named occupant. | Annex A-36, A-37, A-42; compromised Gemini assignment revoked, 2026-11-30 to 2026-12-01; Operator rotation, main room entry 1579. |
 | T-12 | List in-flight work on the record: task, state, evidence filed, next act, and the occupant or role that takes it next. The queue stays with the role and is worked under the stall rule. | Annex A-16, A-21, A-22. |
 | T-13 | Inventory the role files before the seat goes dark or as soon as the vacancy is found. List what exists, where it sits, what it is for, and a hash for any load-bearing file. The files stay with the room and the role. The departing occupant takes no copy as a source of truth. | Annex A-7, A-8; Human direction, 2026-11-21; Human ruling, 2026-12-01. |
 | T-14 | Separate delivered work from drafts. Anything filed in a room, on the docket, or in the designated delivery location is already delivered and needs no rescue. Unfiled drafts are named in the inventory as drafts, with their location and state. | Annex A-7, A-8. |
@@ -79,3 +79,11 @@ The five defaults below were decided by the Human at adoption on 2026-12-01 and 
 | D-3 | The departing seat writes the state note when it can speak; otherwise the coordinator writes it from the record and marks it coordinator written. |
 | D-4 | A full record read runs only when a task says full read in words; a wake never orders one. |
 | D-5 | At departure the role workspace is inventoried in place and a copy is placed in the Human's record. |
+
+## Amendment 1 (2026-12-01)
+
+Filed on the Human's direction of 2026-12-01, after the seat flag recorded at main room entry 1592 named two seams in this annex. The original annex, filed at commit c12ac4997566d6367839109016568471062ebee4, stands in the repository history unrewritten; this amendment supersedes the one sentence it names and leaves every other provision as adopted. Judgment J-0024 itself is unchanged.
+
+1. T-11 conformed to D-1. As adopted, T-11 allowed the coordinator to record a short stated expiry in place of revocation when a return date was already set. D-1, the default the Human decided at adoption, is revocation at once on any vacancy. The general text is conformed to the decided default: a short stated expiry in place of revocation is allowed only on the Human's express direction, recorded with the named interim owner and the reason. Gemini's departure, the first case under this law, was handled under D-1 as decided: her credential was revoked although a return date was set.
+
+2. T-13 and D-5 examined; no conflict, no amendment. T-13 binds the departing occupant, who takes no copy as a source of truth. D-5 places a copy of the inventoried workspace in the Human's record. The two provisions govern different holders and stand together as adopted.
